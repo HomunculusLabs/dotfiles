@@ -58,7 +58,7 @@ ${orange}@@${reset}  ${purple}@@@@@@@@@@@@@@@ @@@@@@@${reset}  ${gray}@@@@${rese
 EOF
 
 # Now run neofetch with this colored ASCII
-neofetch --source "$temp_file" --config /Users/t3rpz/.config/neofetch/config.conf
+neofetch --source "$temp_file" --config "$HOME/.config/neofetch/config.conf"
 
 # Cleanup
 rm "$temp_file"

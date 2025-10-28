@@ -5,7 +5,7 @@ art_file=$(mktemp)
 info_file=$(mktemp)
 
 # Get the ASCII art with color
-cat /Users/t3rpz/.config/neofetch/custom_art.txt | lolcat -S 25 -p 2 > "$art_file"
+cat "$HOME/.config/neofetch/custom_art.txt" | lolcat -S 25 -p 2 > "$art_file"
 
 # Get system info without ASCII
 neofetch --off 2>/dev/null | tail -n +2 > "$info_file"
