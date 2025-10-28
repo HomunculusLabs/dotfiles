@@ -4,7 +4,7 @@
 # The trick is to use neofetch's built-in functionality but override the ASCII source
 
 # First, let's run our colored script and capture its output
-ASCII_ART=$(/Users/t3rpz/.config/neofetch/gruvbox_simple.sh)
+ASCII_ART=$("$HOME/.config/neofetch/gruvbox_simple.sh")
 
 # Create a temporary file with the colored ASCII
 temp_ascii=$(mktemp)

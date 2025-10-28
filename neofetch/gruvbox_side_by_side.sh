@@ -5,7 +5,7 @@ art_file=$(mktemp)
 info_file=$(mktemp)
 
 # Get the Gruvbox ASCII art
-/Users/t3rpz/.config/neofetch/gruvbox_simple.sh > "$art_file"
+"$HOME/.config/neofetch/gruvbox_simple.sh" > "$art_file"
 
 # Get system info without ASCII
 neofetch --off 2>/dev/null | tail -n +2 > "$info_file"

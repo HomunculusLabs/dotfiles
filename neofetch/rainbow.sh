@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Show the rainbow ASCII art
-cat /Users/t3rpz/.config/neofetch/custom_art.txt | lolcat
+cat "$HOME/.config/neofetch/custom_art.txt" | lolcat
 
 # Show the system info
 echo ""

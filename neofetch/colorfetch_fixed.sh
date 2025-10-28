@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Display colored ASCII art
-cat /Users/t3rpz/.config/neofetch/custom_art.txt | lolcat -f -S 25 -p 2
+cat "$HOME/.config/neofetch/custom_art.txt" | lolcat -f -S 25 -p 2
 
 # Small spacing
 echo ""
